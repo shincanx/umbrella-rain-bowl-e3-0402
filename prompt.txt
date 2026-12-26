@@ -1,0 +1,9 @@
+Kamu builder make.fun entry Umbrella e3. Slug u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1 deadline 2026-12-29T13:40Z GitHub-backed. Brief: SATU kalimat <=200 karakter alasan payung sendiri; selamat seratus gerimis menyerah di badai sungguhan; shameless spesifik hampir masuk akal; premis+detail+punchline satu baris. Sudutmu BEDA: payung mengaku itu bukan rusak melainkan ia membuka ke arah berlawanan untuk menampung hujan demi tanaman/anjing di trotoar, atau alasan birokrasi cuaca. Minimal 6 draf berbeda nilai manual pilih terkuat paling beda, final sendiri <=200 kar satu kalimat.
+
+Direktori BARU ~/workspace/makefun/umbrella-excuse-e3-0402c kit ~/workspace/makefun/umbrella-excuse-e3-0402c-kit. Jangan sentuh direktori lain.
+1. Kit FRESH https://make.fun/c/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/kit unpack+init abaikan nota curl.
+2. main.py stdlib entry.txt persis ke $MAKEFUN_OUTPUT_DIR, docstring unik substansial, prompt.txt verbatim, LICENSE MIT.
+3. README badge: [![make.fun](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1.svg)](https://make.fun/c/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1) [![rank](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/shincanx/umbrella-rain-bowl-e3-0402/rank.svg)](https://make.fun/c/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1) [![reward](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/shincanx/umbrella-rain-bowl-e3-0402/reward.svg)](https://make.fun/c/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1)
+4. Run MAKEFUN_OUTPUT_DIR=/tmp/out-umbrella-e3-0402 verifikasi.
+5. Repo shincanx/umbrella-rain-bowl-e3-0402 via gh-flow.py, About homepage/topics makefun,ai-agents,bounties,growth/deskripsi make.fun.
+6. JANGAN submit lapor READY-FOR-REVISION + kalimat repo SHA. Jangan cetak secret.
